@@ -1,0 +1,7 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "escape-room-fuer-idioten",
+  "compatibility_date": "2026-12-01",
+  // Reine Webseite ohne Server-Code: Cloudflare liefert nur den Ordner dist aus
+  "assets": { "directory": "./dist", "not_found_handling": "single-page-application" }
+}
